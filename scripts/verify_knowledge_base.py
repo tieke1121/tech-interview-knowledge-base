@@ -204,6 +204,7 @@ def main():
         "08-interview-questions",
         "09-review",
         "10-ai-data-engineering",
+        "11-cxmt-dwh",
     ]
 
     total_docs = 0
@@ -256,7 +257,7 @@ def main():
             learning_status_counter[l_st if l_st in learning_status_counter else "未知"] += 1
             
             # 1. 结构质量
-            is_tech = mod in ["01-bigdata", "02-data-platform", "03-java-engineering", "08-interview-questions"]
+            is_tech = mod in ["01-bigdata", "02-data-platform", "03-java-engineering", "08-interview-questions", "11-cxmt-dwh"]
             s_errs = verify_structural_quality(md_file, content, fm, is_tech)
             if s_errs:
                 structural_errors.append((rel_path, s_errs))

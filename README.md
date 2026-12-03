@@ -8,6 +8,8 @@
 
 ## 本轮基础补强
 
+**岗位专项：长鑫存储数据仓库工程师。** 六篇冲刺资料覆盖 StarRocks（按 Doris 迁移视角写）、DRAM 制造数据业务、半导体数仓建模、接入调度与质量、SQL 调优与手写 SQL、项目深挖与行为面试，附 14 天计划。[进入长鑫专项](11-cxmt-dwh/README.md)
+
 新增 [Linux](08-interview-questions/07-linux.md)、[网络](08-interview-questions/08-network.md)、[Docker](08-interview-questions/09-docker.md)三篇，共 18 道双角色练习，与原六方向 36 题配合复习。
 
 另补 [SQL 与建模](08-interview-questions/10-sql-modeling.md)、[数据库](08-interview-questions/11-database.md)、[分布式正确性](08-interview-questions/12-distributed-correctness.md)三篇 18 题。分类题库合计 12 篇、72 题；SQL 六题附可运行输入和结果核验脚本。[数据库并发与故障实验](code-demos/correctness-lab/README.md)另有 13 项实测结果，包含 PostgreSQL 并发与应用进程崩溃恢复。[真实 Kafka 故障实验](code-demos/kafka-fault-lab/README.md)再补 5 项实测及六道双角色延伸题，覆盖 Broker 强杀、网络隔离和恢复对账。
@@ -67,6 +69,7 @@ tech-interview-knowledge-base/
 ├── 08-interview-questions/ # 分类面试题库 (基础/原理/场景/系统设计/管理行为题)
 ├── 09-review/              # 错题记录、阶段复习自测与薄弱知识攻坚
 ├── 10-ai-data-engineering/ # 模块10：AI数据架构与非结构化数据工程 (解析/切分/索引/混合检索/RAG评估与闭环)
+├── 11-cxmt-dwh/            # 模块11：长鑫存储数仓工程师专项 (StarRocks/半导体数据/建模/管道/SQL/答辩)
 ├── code-demos/             # 面试实战代码库 (Flink/Paimon/Spark/Kafka/Java 教学示例及集群提交脚本)
 ├── templates/              # 统一文档模板 (技术文档/管理文档/项目复盘模板)
 └── scripts/                # 自动化检查脚本 (结构质量、引用路径与事实隔离三维质检)
