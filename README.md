@@ -8,7 +8,7 @@
 
 ## 本轮基础补强
 
-**岗位专项：长鑫存储数据仓库工程师。** 六篇冲刺资料覆盖 StarRocks（按 Doris 迁移视角写）、DRAM 制造数据业务、半导体数仓建模、接入调度与质量、SQL 调优与手写 SQL、项目深挖与行为面试，附 14 天计划。[进入长鑫专项](11-cxmt-dwh/README.md)
+**岗位专项：长鑫存储数据仓库工程师。** 七篇冲刺资料（85% 硬核技术与 CAP/PACELC/Raft/LSM 分布式理论 + StarRocks/Flink/Spark/Kafka/HBase/Paimon 大厂高频题 + SQL 调优与手写 SQL + 项目深挖；15% 业务术语速览），附 14 天计划。[进入长鑫专项](11-cxmt-dwh/README.md)
 
 新增 [Linux](08-interview-questions/07-linux.md)、[网络](08-interview-questions/08-network.md)、[Docker](08-interview-questions/09-docker.md)三篇，共 18 道双角色练习，与原六方向 36 题配合复习。
 
